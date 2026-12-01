@@ -29,4 +29,6 @@
 
 `main.py`, `node.py`, `executive.py`, `BST.py`
 
+## Lab08
 
+`pokeball.py`, `pokedex_funcs.py`, `pokedex_internals.py`, `pokedex_menu.py`, `pokemon.py`, `pokemon.txt`
